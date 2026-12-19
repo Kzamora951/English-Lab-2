@@ -33,7 +33,7 @@ sealed class ApkCheckResult {
  * y lanza el instalador nativo usando FileProvider.
  */
 object ApkUpdater {
-    const val RELEASES_API_URL = "https://api.github.com/repos/Kzamora951/EnglishLab/releases/latest"
+    const val RELEASES_API_URL = "https://api.github.com/repos/Kzamora951/English-Lab-2/releases/latest"
 
     suspend fun checkLatestRelease(rustBridge: RustBridge?): ApkCheckResult =
         withContext(Dispatchers.IO) {

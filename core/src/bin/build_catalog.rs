@@ -8,7 +8,7 @@ use rusqlite::{params, Connection};
 use serde::Deserialize;
 use sha2::{Digest, Sha256};
 
-const BASE_OTA_URL: &str = "https://kzamora951.github.io/EnglishLab/data";
+const BASE_OTA_URL: &str = "https://kzamora951.github.io/English-Lab-2/data";
 const SCHEMA_VERSION: u32 = 1;
 
 #[derive(Debug, Deserialize)]

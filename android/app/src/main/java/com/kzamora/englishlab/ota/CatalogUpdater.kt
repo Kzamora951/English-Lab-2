@@ -25,7 +25,7 @@ sealed class CatalogUpdateResult {
  * Nunca toca ni sobrescribe progress.db.
  */
 object CatalogUpdater {
-    const val MANIFEST_URL = "https://kzamora951.github.io/EnglishLab/data/manifest.json"
+    const val MANIFEST_URL = "https://kzamora951.github.io/English-Lab-2/data/manifest.json"
     private const val CONNECT_TIMEOUT_MS = 10_000
     private const val READ_TIMEOUT_MS = 20_000
 

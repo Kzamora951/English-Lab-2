@@ -9,20 +9,20 @@ fn sample_manifest_json() -> &'static str {
       "published_at": "2026-12-18T18:00:00Z",
       "notes": "Add level 2 verbs",
       "catalog": {
-        "url": "https://kzamora951.github.io/EnglishLab/data/catalog.db",
+        "url": "https://kzamora951.github.io/English-Lab-2/data/catalog.db",
         "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
         "size_bytes": 120000
       },
       "images": [
         {
           "path": "irregular/go.webp",
-          "url": "https://kzamora951.github.io/EnglishLab/data/images/irregular/go.webp",
+          "url": "https://kzamora951.github.io/English-Lab-2/data/images/irregular/go.webp",
           "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
           "size_bytes": 1024
         },
         {
           "path": "phrasal/give_up.webp",
-          "url": "https://kzamora951.github.io/EnglishLab/data/images/phrasal/give_up.webp",
+          "url": "https://kzamora951.github.io/English-Lab-2/data/images/phrasal/give_up.webp",
           "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
           "size_bytes": 2048
         }

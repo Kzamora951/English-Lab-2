@@ -4,9 +4,9 @@ export const LOCAL_SCHEMA_VERSION = 1;
 export const APP_VERSION_CODE = 1;
 export const APP_VERSION_NAME = '0.1.0';
 export const REMOTE_MANIFEST_URL =
-  'https://kzamora951.github.io/EnglishLab/data/manifest.json';
+  'https://kzamora951.github.io/English-Lab-2/data/manifest.json';
 export const GITHUB_RELEASES_API_URL =
-  'https://api.github.com/repos/Kzamora951/EnglishLab/releases/latest';
+  'https://api.github.com/repos/Kzamora951/English-Lab-2/releases/latest';
 
 export function evaluateOtaUpdate(
   localCatalogVersion: number,
